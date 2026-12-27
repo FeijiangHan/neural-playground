@@ -2,7 +2,7 @@
 
 **Rewind a model’s answer, change one activation, and watch the next word change.**
 
-Neural Playground is an interactive interpretability prototype for [Google AI Edge Gallery](https://developers.google.com/edge/gallery). It runs Qwen3.5-2B on a Python host and gives a desktop or phone browser access to real model internals. Type your own prompt, inspect a decision across 24 layers, then compare two continuations from the same prefix.
+Neural Playground is an interactive interpretability prototype. It runs Qwen3.5-2B on a Python host and gives a desktop or phone browser access to real model internals. Type your own prompt, inspect a decision across 24 layers, then compare two continuations from the same prefix.
 
 [Run locally](#quick-start) · [Illustrated field guide](docs/GUIDE.md) · [Setup and troubleshooting](docs/SETUP.md) · [Methods and evidence](docs/METHODS.md)
 
