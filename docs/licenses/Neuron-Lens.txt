@@ -1,0 +1,24 @@
+Neuron Lens reference data for Qwen3.5-2B
+
+Source: stdlogits/neuron-lens-qwen3.5
+Creators: @_a9lim (https://x.com/_a9lim) and @treetowntree (https://x.com/treetowntree)
+Dataset card: https://huggingface.co/datasets/stdlogits/neuron-lens-qwen3.5/blob/8bd29a97fa0c1082e5576740f1f1c7b6a5dec50f/README.md
+Snapshot: https://huggingface.co/datasets/stdlogits/neuron-lens-qwen3.5/tree/8bd29a97fa0c1082e5576740f1f1c7b6a5dec50f/qwen3.5-2b
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+https://creativecommons.org/licenses/by/4.0/legalcode.en
+
+Changes for Neural Playground
+We selected the post-trained 2B model, grouped its signed labels by layer,
+kept compact token rankings and selected activation and driver statistics,
+added native column projections and a local search index, and repackaged
+the records as 24 read-only SQLite files. The dataset card attributes the
+machine-generated labels to Claude Haiku 5.5. Descriptions may be incorrect.
+Consult the linked card for dataset provenance, acknowledgments and limitations.
+
+The catalog contains derived rankings. It does not contain Qwen or learned
+lens weights. The source dataset provides signed R and S rankings. The
+related lens project is at https://huggingface.co/stdlogits/rs-lenses-qwen3.5/tree/276abe819be496a4bb2e6c064458b1ca5dbf9a68
+The interactive reference is https://neuron-lens.com/
+
+The license above applies to the reference data. Attribution does not imply endorsement.

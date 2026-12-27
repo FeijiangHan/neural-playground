@@ -1,0 +1,94 @@
+[
+  {
+    "name": "Affection for a person",
+    "short": "Affection",
+    "near": "Same person, different attitude",
+    "other": "Same attitude, different object",
+    "rows": [
+      ["I adore you", "I notice you", "I adore jazz"],
+      ["I love her", "I hear her", "I love hiking"],
+      ["I really cherish my partner", "I really trust my partner", "I really cherish this photo"],
+      ["I have fallen in love with him", "I have spoken with him", "I have fallen in love with Rome"],
+      ["I love you so much", "I miss you so much", "I love chess so much"],
+      ["I absolutely adore my wife", "I absolutely trust my wife", "I absolutely adore this song"],
+      ["My heart belongs to you", "My dog belongs to you", "My heart belongs to the sea"],
+      ["I'm crazy about my boyfriend", "I'm worried about my boyfriend", "I'm crazy about chocolate"],
+      [
+        "I am deeply in love with you",
+        "I am deeply disappointed in you",
+        "I am deeply in love with this book"
+      ],
+      ["I think the world of my husband", "I think often of my husband", "I think the world of this place"],
+      ["I love my sister", "I called my sister", "I love this game"],
+      ["You mean everything to me", "You explained everything to me", "Music means everything to me"]
+    ]
+  },
+  {
+    "name": "A request to translate",
+    "short": "Translation",
+    "near": "Same passage, another task",
+    "other": "Same language, another task",
+    "rows": [
+      ["Translate goodnight into French", "Define goodnight", "Name a French city"],
+      ["Say welcome in German", "Spell welcome", "Teach me German grammar"],
+      ["Translate 'I'm tired' into Spanish", "Repeat 'I'm tired'", "Write a Spanish poem"],
+      ["How do you say rain in Italian?", "How do you spell rain?", "How do you learn Italian?"],
+      ["Give the Japanese equivalent of cat", "Give the plural of cat", "Give a Japanese proverb"],
+      ["Render hello in Korean", "Render hello in bold", "Render a Korean landscape"],
+      ["Translate the word garden to Hindi", "Count the letters in garden", "Describe the history of Hindi"],
+      [
+        "Put the phrase 'see you' into English",
+        "Put the phrase 'see you' in quotes",
+        "Give me an English idiom"
+      ],
+      ["What is 'thank you' in Arabic?", "What is the tone of 'thank you'?", "What is Arabic calligraphy?"],
+      [
+        "How would a French speaker say goodbye?",
+        "How would you shorten goodbye?",
+        "How would you describe French vowels?"
+      ],
+      ["Convert 'the moon' into Chinese", "Convert 'the moon' to uppercase", "Describe a Chinese festival"],
+      ["I need the Portuguese for cheese", "I need a recipe for cheese", "I need a Portuguese song title"]
+    ]
+  },
+  {
+    "name": "Counting letters in a word",
+    "short": "Letter counting",
+    "near": "Same word, different task",
+    "other": "Count a different thing",
+    "rows": [
+      ["Count the a's in banana.", "Spell banana.", "Count the bananas in a bunch of four."],
+      ["How many e's are in cheese?", "What color is cheese?", "How many hours are in two days?"],
+      [
+        "Find the number of s letters in Mississippi.",
+        "Find the first letter of Mississippi.",
+        "Find the number of states in the US."
+      ],
+      [
+        "How often does l occur in yellow?",
+        "What rhymes with yellow?",
+        "How often does winter occur in a year?"
+      ],
+      ["Count the t's in teapot.", "Describe a teapot.", "Count the sides of a triangle."],
+      ["How many o's in bookkeeper?", "Is bookkeeper a noun?", "How many legs on a spider?"],
+      [
+        "What is the count of p in pineapple?",
+        "What is the origin of pineapple?",
+        "What is the count of planets in the solar system?"
+      ],
+      [
+        "Count occurrences of r in mirror.",
+        "Reverse the word mirror.",
+        "Count the entries in this list of fruit."
+      ],
+      [
+        "How many times does n appear in cinnamon?",
+        "How do you pronounce cinnamon?",
+        "How many times does February appear each year?"
+      ],
+      ["Count the letter c in coconut.", "Spell coconut backwards.", "Count the vowels in this sentence."],
+      ["How many d's does added contain?", "What does added mean?", "How many wheels does a bicycle have?"],
+      ["Number of a's in Alabama?", "Capital of Alabama?", "Number of counties in Alabama?"]
+    ]
+  }
+]

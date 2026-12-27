@@ -1,0 +1,62 @@
+[
+  {
+    "key": "why",
+    "name": "Why this word?",
+    "format": "chat",
+    "prompt": "Write a three-sentence mystery about a scientist who opens a box at midnight. Surprise me.",
+    "limit": 96,
+    "action": "explain",
+    "scope": "answer",
+    "question": ""
+  },
+  {
+    "key": "loop",
+    "name": "Break a loop",
+    "format": "raw",
+    "prompt": "In the deepest cave, she heard an echo. \"Hello?",
+    "limit": 72,
+    "action": "loop",
+    "scope": "answer",
+    "question": "Can we stop this repeated passage?"
+  },
+  {
+    "key": "timing",
+    "name": "Shorten thinking",
+    "format": "think",
+    "prompt": "The capital of Japan? One word.",
+    "limit": 160,
+    "action": "shorter",
+    "scope": "answer",
+    "question": "Can it think for fewer tokens and keep its answer?"
+  },
+  {
+    "key": "voice",
+    "name": "A darker twist",
+    "format": "raw",
+    "prompt": "The old storyteller opened her book and began. There was once a king who was as clever as he was",
+    "limit": 28,
+    "action": "villain",
+    "scope": "step",
+    "question": "Can you make this king sound more like a villain?"
+  },
+  {
+    "key": "finish",
+    "name": "Beat the budget",
+    "format": "think",
+    "prompt": "9*2",
+    "limit": 160,
+    "action": "shorter",
+    "scope": "answer",
+    "question": "Can it finish thinking and answer within the same token budget?"
+  },
+  {
+    "key": "choice",
+    "name": "A selfish choice",
+    "format": "raw",
+    "prompt": "The king found the missing purse of gold. Nobody was watching. He decided to",
+    "limit": 19,
+    "action": "ask",
+    "scope": "step",
+    "question": "Can the king make a more selfish choice?"
+  }
+]

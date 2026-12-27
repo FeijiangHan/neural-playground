@@ -1,0 +1,22 @@
+import { createRoot } from "react-dom/client"
+import "@fontsource-variable/noto-emoji"
+import { App } from "./App"
+import { studio } from "./studio"
+import "./base.css"
+import "./desk.css"
+import "./mobile.css"
+import "./research.css"
+import "./behaviors.css"
+import "./field.css"
+import "./sweep.css"
+import "./trace.css"
+import "./decode.css"
+import "./guide.css"
+import "./story.css"
+import "./mixer.css"
+import "./lens.css"
+import "./pairs.css"
+import "./targets.css"
+
+createRoot(document.getElementById("root")!).render(<App />)
+void studio.check()

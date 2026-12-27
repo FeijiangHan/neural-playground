@@ -1,0 +1,420 @@
+.restore-check {
+  margin-top: 14px;
+  border: 1px solid #bfcdf1;
+  border-radius: 12px;
+  padding: 14px;
+  background: #fbfcff;
+}
+.restore-check > div:first-child {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #274587;
+  font-size: 14px;
+}
+.restore-check > div:first-child svg {
+  flex-shrink: 0;
+}
+.restore-run {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  margin-top: 10px;
+  background: #214fcb;
+  color: white;
+  width: 100%;
+  border-radius: 11px;
+  font-weight: 600;
+  gap: 6px;
+}
+.restore-run:hover {
+  background: #173a9d;
+}
+.restore-check summary {
+  cursor: pointer;
+  color: #1848c0;
+  font-size: 12px;
+  font-weight: 620;
+  min-height: 24px;
+  padding-block: 4px;
+}
+.restore-outcome {
+  border-top: 1px solid #d6def5;
+  padding-top: 10px;
+  margin-top: 9px;
+}
+.restore-outcome > b {
+  color: #135545;
+  font-size: 14px;
+}
+.restore-rows {
+  margin-top: 5px;
+}
+.restore-rows > div {
+  display: grid;
+  grid-template-columns: minmax(90px, 1.25fr) minmax(0, 1fr) minmax(0, 0.6fr);
+  align-items: center;
+  font-size: 12px;
+  min-height: 27px;
+  gap: 5px;
+}
+.restore-rows .link {
+  justify-content: flex-start;
+  padding: 4px 0;
+  text-align: left;
+  font-size: 12px;
+}
+.restore-rows span:last-child {
+  font: 520 11px var(--mono);
+  text-align: right;
+}
+.restore-rows > div:last-child {
+  background: #e1f2ed;
+  border-radius: 7px;
+  margin-inline: -6px;
+  padding-inline: 6px;
+  animation: trace-band 0.4s ease-out;
+}
+@media (max-width: 410px) {
+  .restore-check {
+    padding: 9px;
+  }
+  .restore-rows > div,
+  .restore-rows .link {
+    font-size: 11px;
+  }
+  .restore-rows span:last-child {
+    font-size: 10px;
+  }
+  .restore-rows > div {
+    grid-template-columns: 1.32fr 1fr 0.73fr;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .restore-rows > div:last-child {
+    animation: none;
+  }
+}
+.analysis-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.analysis-row .analysis-context {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  flex: 1 1 375px;
+}
+.trace-start {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 34px;
+  padding: 7px 12px;
+  margin: 8px 0;
+  border-radius: 22px;
+  background: #eff1ff;
+  color: #4731af;
+  font-size: 13px;
+  font-weight: 640;
+  box-shadow: inset 0 0 0 1px #d2d9fa;
+}
+.trace-start:hover,
+.trace-start[aria-pressed="true"] {
+  background: #5638b3;
+  color: white;
+  box-shadow: none;
+}
+.study-views {
+  scroll-margin-top: 74px;
+}
+.edit-trace {
+  border-radius: 19px;
+  border: 1px solid #d4dff2;
+  background: linear-gradient(162deg, #f4f7ff 0%, #fff 51%, #effbf8);
+  padding: 17px 19px;
+  font-size: 13px;
+  line-height: 1.5;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.trace-top,
+.trace-foot,
+.trace-account > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+}
+.trace-top > div {
+  display: grid;
+  gap: 3px;
+  min-width: 0;
+}
+.trace-top > div > b {
+  font: 680 17px/1.2 var(--display);
+  letter-spacing: -0.035em;
+}
+.trace-top span,
+.edit-trace small {
+  color: #495873;
+}
+.trace-top .movie-play {
+  flex-shrink: 0;
+}
+.trace-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px;
+  margin: 12px 0;
+}
+.trace-pair > div {
+  min-width: 0;
+  position: relative;
+  background: #e7eeff;
+  color: #194aba;
+  border-radius: 12px;
+  padding: 8px 12px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  column-gap: 3px;
+}
+.trace-pair > div + div {
+  color: #00604e;
+  background: #dcf6ee;
+}
+.trace-pair span {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  font-size: 11.5px;
+  font-weight: 570;
+}
+.trace-pair span:before {
+  display: inline-block;
+  content: "";
+  width: 19px;
+  border-bottom: 2px solid currentColor;
+}
+.trace-pair > div + div span:before {
+  border-bottom-style: dashed;
+}
+.trace-pair b {
+  letter-spacing: -0.04em;
+  font: 680 21px/1.4 var(--display);
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  animation: word-in 0.16s ease-out;
+}
+.trace-pair em {
+  font: 520 12px var(--mono);
+}
+.trace-plot {
+  height: clamp(120px, 17vh, 178px);
+  position: relative;
+  isolation: isolate;
+}
+.trace-plot svg,
+.trace-plot input {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+.trace-plot input {
+  cursor: ew-resize;
+  opacity: 0;
+}
+.trace-plot:focus-within {
+  outline: 2px solid #294fe8;
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+.trace-ticks {
+  position: relative;
+  height: 32px;
+  margin: 2px 0 0;
+}
+.trace-ticks button {
+  width: max-content;
+  white-space: nowrap;
+  position: absolute;
+  top: 0;
+  transform: translateX(-50%);
+  padding: 5px 3px;
+  border-radius: 6px;
+  text-align: center;
+  color: #50617a;
+  font: 520 11px/1.35 var(--mono);
+  min-height: 26px;
+  min-width: 26px;
+}
+.trace-ticks .injected {
+  color: #6136b3;
+  background: #eee8ff;
+}
+.trace-ticks button:hover,
+.trace-ticks button[aria-pressed="true"] {
+  background: #4834a6;
+  color: white;
+}
+.trace-foot {
+  color: #6030b5;
+  font-size: 12px;
+  font-weight: 590;
+  flex-wrap: wrap;
+}
+.trace-foot button {
+  font-size: 12px;
+}
+.modal .edit-trace p {
+  font-size: 12.5px;
+  color: #3e526b;
+  line-height: 1.5;
+  margin: 7px 0;
+}
+.trace-account {
+  border: 1px solid #dce5ee;
+  border-radius: 13px;
+  background: #ffffffeb;
+  padding: 12px;
+  margin: 11px 0 8px;
+}
+.trace-account strong {
+  font: 600 13px var(--mono);
+  letter-spacing: -0.025em;
+}
+.trace-account > div:first-child {
+  flex-wrap: wrap;
+  margin-bottom: 9px;
+}
+.trace-account .trace-part {
+  font-size: 12px;
+  color: #3d4c68;
+  display: grid;
+  grid-template-columns: minmax(76px, 113px) minmax(27px, 1fr) 77px;
+  line-height: 1.25;
+  min-height: 26px;
+}
+.trace-part > b {
+  font: 560 11.5px var(--mono);
+  text-align: right;
+}
+.trace-part > div {
+  position: relative;
+  height: 9px;
+  background: #f2f5fa;
+  border-radius: 9px;
+}
+.trace-part > div:before {
+  content: "";
+  position: absolute;
+  inset: -3px auto -3px 50%;
+  width: 1px;
+  background: #9aacc4;
+}
+.trace-part > div i {
+  position: absolute;
+  height: 100%;
+  border-radius: 6px;
+  min-width: 0;
+  animation: trace-band 0.5s ease-out;
+}
+@keyframes trace-band {
+  from {
+    opacity: 0.1;
+    transform: translateY(3px);
+  }
+}
+.trace-account summary {
+  color: #1548cd;
+  font-weight: 600;
+  font-size: 12px;
+  cursor: pointer;
+  min-height: 24px;
+  display: flex;
+  align-items: center;
+}
+.trace-account summary:after {
+  content: "+";
+  margin-left: 6px;
+}
+.trace-account details[open] summary:after {
+  content: "−";
+}
+.edit-trace small {
+  font-size: 11.5px;
+}
+@media (max-width: 1100px) {
+  .trace-pair > div {
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+  }
+  .trace-pair b {
+    max-width: 100%;
+  }
+}
+@media (max-width: 640px) {
+  .analysis-row {
+    gap: 0;
+    margin-bottom: 9px;
+  }
+  .analysis-row .analysis-context {
+    flex: 0 0 100%;
+    padding-bottom: 4px;
+  }
+  .trace-start {
+    min-height: 38px;
+    margin: 3px 0;
+  }
+  .edit-trace {
+    padding: 13px 12px;
+  }
+  .trace-pair > div {
+    padding: 8px;
+  }
+  .trace-pair span {
+    font-size: 10px;
+  }
+  .trace-pair span:before {
+    width: 11px;
+  }
+  .trace-pair b {
+    font-size: 18px;
+  }
+  .trace-ticks button {
+    font-size: 10px;
+    padding-inline: 1px;
+    min-width: 21px;
+  }
+  .trace-account {
+    padding: 9px;
+  }
+  .trace-account .trace-part {
+    grid-template-columns: minmax(67px, 1.35fr) 1fr 65px;
+    font-size: 11px;
+  }
+  .trace-part > b {
+    font-size: 10px;
+  }
+  .trace-plot {
+    height: 134px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .trace-pair b,
+  .trace-part > div i {
+    animation: none;
+  }
+}

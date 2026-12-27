@@ -1,0 +1,186 @@
+.target-progress {
+  background: linear-gradient(145deg, #f3f6ff, #f9fbff);
+  border: 1px solid #dbe4f7;
+  border-radius: 16px;
+  padding: 14px 16px;
+  margin: 14px 0;
+  font-size: 13px;
+  line-height: 1.4;
+  color: #3f5072;
+  font-variant-numeric: tabular-nums;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.target-progress header,
+.target-progress footer {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4px 10px;
+}
+.target-progress header strong,
+.target-progress header b {
+  font-size: 15px;
+  color: #3539a8;
+}
+.target-progress footer b,
+.target-progress footer .link {
+  color: #3746ab;
+  font-size: 12px;
+  min-height: 24px;
+  display: inline-flex;
+  align-items: center;
+}
+.target-progress small {
+  display: block;
+  color: #4d607e;
+  font-size: 12px;
+  margin-top: 5px;
+}
+.target-progress small.rank-units {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: #323c6c;
+}
+.target-progress small.strong-gain {
+  color: #844019;
+  margin-top: 8px;
+}
+.target-progress .rank-chart {
+  position: relative;
+  margin: 10px 4px 8px;
+  height: 68px;
+  padding: 0;
+  display: block;
+}
+.rank-chart svg {
+  width: 100%;
+  height: 68px;
+  display: block;
+}
+.rank-chart input[type="range"] {
+  position: absolute;
+  touch-action: pan-y;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: ew-resize;
+}
+.rank-chart:focus-within {
+  outline: 2px solid #314ee4;
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+.rank-chart i {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  height: 6px;
+  width: 6px;
+  background: #008569;
+  border-radius: 50%;
+}
+.rank-chart i.active-rank {
+  width: 11px;
+  height: 11px;
+  background: #5044d1;
+  border: 2px solid white;
+  box-shadow: 0 0 0 4px #4334cd24;
+  pointer-events: none;
+}
+.rank-chart .rank-line {
+  stroke: #6653d9;
+  stroke-width: 1.8;
+}
+.guide-field .gain-limit label {
+  display: inline-flex;
+  font-size: 12px;
+}
+.guide-field .gain-limit small {
+  line-height: 1.5;
+}
+
+.target-progress .rank-impact {
+  margin-top: 9px;
+  color: #405174;
+  font-size: 12px;
+}
+.target-progress .rank-impact strong {
+  color: #344c75;
+  font-size: 12px;
+}
+.target-progress .impact-bar {
+  display: flex;
+  border-radius: 6px;
+  background: #e0e7f8;
+  height: 6px;
+  overflow: hidden;
+  margin: 5px 0;
+}
+.target-progress .impact-key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 14px;
+}
+.impact-key span::before {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-right: 5px;
+}
+.impact-key span:first-child::before,
+.impact-bar i:first-child {
+  background: #6152d1;
+}
+.impact-key span:last-child::before,
+.impact-bar i:last-child {
+  background: #c37229;
+}
+
+.switch-winners {
+  margin: 12px 0;
+  color: #1b3055;
+  font-size: 15px;
+}
+.switch-winners p {
+  color: #475d79;
+  font-size: 13px;
+  margin: 5px 0 9px;
+  line-height: 1.5;
+}
+.switch-winners > div {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(156px, 100%), 1fr));
+  gap: 8px;
+}
+.switch-winners button {
+  display: grid;
+  gap: 4px;
+  border-radius: 13px;
+  border: 1px solid #d4deed;
+  text-align: left;
+  background: #f7f9ff;
+  color: #2442ac;
+  overflow-wrap: anywhere;
+  padding: 9px 13px;
+}
+.switch-winners button b {
+  font-size: 17px;
+}
+.switch-winners button span {
+  color: #425471;
+  font-size: 11.5px;
+  font-family: var(--mono);
+}
+.switch-winners button:hover {
+  background: #edf0ff;
+}
+.switch-winners button[aria-pressed="true"] {
+  background: #e9edff;
+  border-color: #5f55d7;
+  box-shadow: inset 0 0 0 1px #5f55d7;
+}
